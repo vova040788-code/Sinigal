@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true"
+    android:scrollbarThumbVertical="@drawable/thumb"
+    android:scrollbarTrackVertical="@drawable/track"
+    android:scrollbarSize="6dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="22dp" android:paddingEnd="22dp"
+        android:paddingTop="46dp" android:paddingBottom="30dp">
+
+        <View android:layout_width="76dp" android:layout_height="76dp"
+            android:background="@drawable/mark_big"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/app_name"
+            android:textSize="27sp" android:textStyle="bold" android:textColor="@color/text"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="@string/setup_sub"
+            android:textSize="13sp" android:textColor="@color/text2"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="26dp" android:orientation="vertical"
+            android:background="@drawable/card" android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/addr_label" android:textSize="12sp"
+                android:textColor="@color/text2"/>
+            <EditText android:id="@+id/input"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:hint="192.168.1.50"
+                android:textColorHint="@color/text3" android:textColor="@color/text"
+                android:textSize="16sp" android:padding="13dp"
+                android:background="@drawable/field" android:singleLine="true"
+                android:imeOptions="actionGo" android:importantForAutofill="no"/>
+
+            <Button android:id="@+id/go" style="@style/BtnPrimary"
+                android:layout_marginTop="14dp" android:text="@string/connect"/>
+            <Button android:id="@+id/scan" style="@style/BtnGhost"
+                android:layout_marginTop="9dp" android:text="@string/scan"/>
+
+            <ProgressBar android:id="@+id/busy"
+                android:layout_width="26dp" android:layout_height="26dp"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+                android:visibility="gone" android:indeterminateTint="@color/amber"/>
+
+            <TextView android:id="@+id/status"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:textSize="12sp"
+                android:lineSpacingExtra="2dp" android:textColor="@color/text2"/>
+
+            <LinearLayout android:id="@+id/found"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="@string/setup_hint"
+            android:textSize="12sp" android:lineSpacingExtra="3dp"
+            android:textColor="@color/text3"/>
+    </LinearLayout>
+</ScrollView>
