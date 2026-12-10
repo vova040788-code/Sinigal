@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp"/>
+            <gradient android:startColor="@color/copper" android:endColor="@color/amber" android:angle="315"/>
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_col" android:gravity="center"
+        android:width="18dp" android:height="18dp"/>
+</layer-list>
