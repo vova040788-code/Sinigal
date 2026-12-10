@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0F1420</color>
+    <color name="surface">#FF1B2334</color>
+    <color name="surface2">#FF24304A</color>
+    <color name="line">#FF2A3650</color>
+    <color name="copper">#FFB87333</color>
+    <color name="amber">#FFE8A33D</color>
+    <color name="amber_lt">#FFFFD24D</color>
+    <color name="cyan">#FF35C4E8</color>
+    <color name="ok">#FF2ECC71</color>
+    <color name="danger">#FFFF4136</color>
+    <color name="text">#FFE8ECF4</color>
+    <color name="text2">#FF8FA3C8</color>
+    <color name="text3">#FF5E6C87</color>
+</resources>
