@@ -126,7 +126,7 @@ public class SetupActivity extends Activity {
             int port = s.getPort();
             String addr = port == 80 ? host : host + ":" + port;
             String name = s.getServiceName() == null ? addr : s.getServiceName();
-            ui.runOnUiThread(() -> {
+            runOnUiThread(() -> {
                 if (devices.containsKey(addr)) return;
                 devices.put(addr, name);
                 addDeviceRow(name, addr);
@@ -174,7 +174,7 @@ public class SetupActivity extends Activity {
 
         io.execute(() -> {
             String err = probe(addr);
-            ui.runOnUiThread(() -> {
+            runOnUiThread(() -> {
                 busy.setVisibility(View.GONE);
                 goBtn.setEnabled(true);
                 if (err == null) {
