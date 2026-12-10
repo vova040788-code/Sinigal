@@ -95,7 +95,7 @@ public class SetupActivity extends Activity {
 
         nsd = (NsdManager) getSystemService(Context.NSD_SERVICE);
         discovery = new NsdManager.DiscoveryListener() {
-            @Override public void onStartDiscoveryFailed(String t, int e) { ui.runOnUiThread(() -> {
+            @Override public void onStartDiscoveryFailed(String t, int e) { runOnUiThread(() -> {
                 setStatus("Не удалось запустить поиск (код " + e + "). Введите адрес вручную.", 2);
                 stopScan();
             }); }
