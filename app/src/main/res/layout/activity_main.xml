@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="54dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="12dp" android:paddingEnd="6dp"
+        android:background="@color/surface">
+
+        <View android:layout_width="26dp" android:layout_height="26dp"
+            android:background="@drawable/mark"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical"
+            android:layout_marginStart="10dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/app_name" android:textColor="@color/text"
+                android:textSize="16sp" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:id="@+id/dot" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="●"
+                    android:textSize="9sp" android:textColor="@color/ok"/>
+                <TextView android:id="@+id/host" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginStart="5dp"
+                    android:textSize="11sp" android:textColor="@color/text2"
+                    android:singleLine="true" android:ellipsize="end" android:maxWidth="170dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <ImageButton android:id="@+id/awake" style="@style/BarBtn"
+            android:src="@drawable/ic_awake_on" android:contentDescription="@string/awake_on"/>
+        <ImageButton android:id="@+id/refresh" style="@style/BarBtn"
+            android:src="@drawable/ic_refresh" android:contentDescription="@string/refresh"/>
+        <ImageButton android:id="@+id/setup" style="@style/BarBtn"
+            android:src="@drawable/ic_tune" android:contentDescription="@string/change_addr"/>
+    </LinearLayout>
+
+    <ProgressBar android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="3dp"
+        android:max="100" android:progress="0"
+        android:progressDrawable="@drawable/progress"/>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView android:id="@+id/web"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+
+        <LinearLayout android:id="@+id/error_box"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:padding="28dp" android:visibility="gone" android:background="@color/bg">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="⚠" android:textSize="46sp" android:textColor="@color/amber"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="@string/offline_title"
+                android:textSize="19sp" android:textStyle="bold" android:textColor="@color/text"/>
+            <TextView android:id="@+id/error_text"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center"
+                android:textSize="13sp" android:lineSpacingExtra="3dp"
+                android:textColor="@color/text2"/>
+            <Button android:id="@+id/retry" style="@style/BtnPrimary"
+                android:layout_marginTop="22dp" android:text="@string/retry"/>
+            <Button android:id="@+id/change" style="@style/BtnGhost"
+                android:layout_marginTop="10dp" android:text="@string/change_addr"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
