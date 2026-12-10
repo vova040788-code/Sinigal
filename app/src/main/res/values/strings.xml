@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ректо</string>
+    <string name="setup_sub">контроллер ректификационной колонны</string>
+    <string name="addr_label">АДРЕС КОНТРОЛЛЕРА</string>
+    <string name="connect">Подключиться</string>
+    <string name="scan">Найти колонну в сети</string>
+    <string name="scan_stop">Остановить поиск</string>
+    <string name="retry">Повторить</string>
+    <string name="refresh">Обновить</string>
+    <string name="change_addr">Сменить адрес</string>
+    <string name="offline_title">Нет связи с колонной</string>
+    <string name="no_link">Контроллер не отвечает</string>
+    <string name="awake_on">Экран не гаснет</string>
+    <string name="awake_off">Экран гаснет обычно</string>
+    <string name="setup_hint">Адрес показан в мониторе порта Arduino IDE при старте платы (строка «IP: …»). Если плата подняла точку доступа Rekto — подключите телефон к ней и укажите 192.168.4.1. Телефон и плата должны быть в одной сети 2.4 ГГц.</string>
+</resources>
