@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.rekto.controller'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "ru.rekto.controller"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        resConfigs "ru"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+        debug { minifyEnabled false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures { buildConfig true }
+}
