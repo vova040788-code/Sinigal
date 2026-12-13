@@ -1,15 +1,15 @@
 plugins { id 'com.android.application' }
 
 android {
-    namespace 'ru.rekto.controller'
+    namespace 'ru.sinigal.controller'
     compileSdk 34
 
     defaultConfig {
-        applicationId "ru.rekto.controller"
+        applicationId "ru.sinigal.controller"
         minSdk 21
         targetSdk 34
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "2.1"
         resConfigs "ru"
     }
 
