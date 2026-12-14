@@ -7,6 +7,7 @@ public final class Store {
     private static final String FILE = "sinigal";
     private static final String K_HOST = "host";
     private static final String K_AWAKE = "awake";
+    private static final String K_FS = "fullscreen";
 
     private Store() {}
 
@@ -24,6 +25,10 @@ public final class Store {
 
     public static void setAwake(Context c, boolean v) { p(c).edit().putBoolean(K_AWAKE, v).apply(); }
 
+    public static boolean fullscreen(Context c) { return p(c).getBoolean(K_FS, false); }
+
+    public static void setFullscreen(Context c, boolean v) { p(c).edit().putBoolean(K_FS, v).apply(); }
+
     public static String normalize(String raw) {
         if (raw == null) return "";
         String s = raw.trim();
@@ -36,4 +41,4 @@ public final class Store {
     }
 
     public static String baseUrl(Context c) { return "http://" + host(c) + "/"; }
-          }
+}
